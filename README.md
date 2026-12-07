@@ -15,3 +15,4 @@ Nhật ký học tập hằng tuần theo lộ trình 7 chặng.
 
 ## Nhật ký
 - [Tuần 1](phase-0/week-01.md)
+
